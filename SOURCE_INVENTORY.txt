@@ -1,0 +1,145 @@
+SOURCE=/home/user/SLICES-SECURITY-AUDIT-NEW
+OUTPUT=/mnt/hgfs/SSAS_TRANSFER/SLICES-SSAS-SYSTEM-DELIVERY-20261228T113010Z
+GENERATED_UTC=2026-12-28T11:30:12Z
+GENERATED_EUROPE_AMSTERDAM=2026-12-28T12:30:12+01:00
+
+=== EXPORTED FILES ===
+config/current_run_id.txt	17 bytes
+stage3-completion/ARTIFACT_MANIFEST.tsv	21659 bytes
+stage3-completion/attack/coverage-status.csv	1793 bytes
+stage3-completion/attack/enterprise-technique-mapping.csv	7584 bytes
+stage3-completion/attack/navigator/slices-enterprise-layer.json	11831 bytes
+stage3-completion/attack/README.md	2738 bytes
+stage3-completion/attack/slices-attack-navigator-layer.json	4323 bytes
+stage3-completion/attack/slices-specific-scenarios.csv	2716 bytes
+stage3-completion/attack/technique-mapping.csv	3699 bytes
+stage3-completion/CHANGELOG.md	2085 bytes
+stage3-completion/config/coverage_matrix.json	8981 bytes
+stage3-completion/config/event-schema.json	1870 bytes
+stage3-completion/config/local_profiles.json	7463 bytes
+stage3-completion/config/pentest_catalog.json	12507 bytes
+stage3-completion/config/registry_schema.json	903 bytes
+stage3-completion/config/scope.example.json	710 bytes
+stage3-completion/config/system.json	971 bytes
+stage3-completion/config/system.json.dashboard-backup-20261225T154459Z	907 bytes
+stage3-completion/config/threat_feeds.json	4063 bytes
+stage3-completion/config/toolchain.json	715 bytes
+stage3-completion/CONTRIBUTING.md	698 bytes
+stage3-completion/deploy/systemd/user/ssas-threat-intel-sync.service	552 bytes
+stage3-completion/deploy/systemd/user/ssas-threat-intel-sync.timer	335 bytes
+stage3-completion/detection/detection-tests.csv	2192 bytes
+stage3-completion/detection/fixtures/admin-role-change.synthetic.json	495 bytes
+stage3-completion/detection/fixtures/auth-failure.synthetic.json	427 bytes
+stage3-completion/detection/fixtures/benign-auth-success.synthetic.json	470 bytes
+stage3-completion/detection/fixtures/chain-replay.synthetic.json	604 bytes
+stage3-completion/detection/fixtures/provenance-invalid.synthetic.json	531 bytes
+stage3-completion/detection/fixtures/signer-hash-mismatch.synthetic.json	508 bytes
+stage3-completion/detection/loki/queries.md	1026 bytes
+stage3-completion/detection/loki-rules/slices-security-rules.yaml	4077 bytes
+stage3-completion/detection/schema/event-catalog.csv	4565 bytes
+stage3-completion/detection/schema/slices-security-event.schema.json	6633 bytes
+stage3-completion/detection/sigma/authentication_failure.yml	570 bytes
+stage3-completion/detection/sigma/blockchain_event_integrity.yml	578 bytes
+stage3-completion/detection/sigma/correlations/auth_failure_burst.yml	622 bytes
+stage3-completion/detection/sigma/financial_invariant_failure.yml	531 bytes
+stage3-completion/detection/sigma/monitoring_pipeline_loss.yml	470 bytes
+stage3-completion/detection/sigma/privilege_change.yml	465 bytes
+stage3-completion/detection/sigma/rules/admin_role_change.yml	880 bytes
+stage3-completion/detection/sigma/rules/api_resource_limit.yml	945 bytes
+stage3-completion/detection/sigma/rules/authentication_config_change.yml	903 bytes
+stage3-completion/detection/sigma/rules/auth_failure.yml	833 bytes
+stage3-completion/detection/sigma/rules/chain_replay.yml	1015 bytes
+stage3-completion/detection/sigma/rules/credential_file_secret.yml	868 bytes
+stage3-completion/detection/sigma/rules/gateway_attack_signature.yml	922 bytes
+stage3-completion/detection/sigma/rules/signer_hash_mismatch.yml	941 bytes
+stage3-completion/detection/sigma/rules/supply_chain_provenance_invalid.yml	1040 bytes
+stage3-completion/detection/sigma/rules/token_anomaly.yml	904 bytes
+stage3-completion/detection/sigma/rules/unapproved_container.yml	896 bytes
+stage3-completion/detection/sigma/signer_rejected_request.yml	524 bytes
+stage3-completion/docs/ACCEPTANCE.md	2180 bytes
+stage3-completion/docs/ARCHITECTURE.md	2813 bytes
+stage3-completion/docs/DAST_RUNBOOK.md	12442 bytes
+stage3-completion/docs/DETECTION_ENGINEERING.md	5155 bytes
+stage3-completion/docs/GITHUB_PUBLICATION.md	1346 bytes
+stage3-completion/docs/OPERATING_MODEL.md	3672 bytes
+stage3-completion/docs/OPERATIONS.md	10035 bytes
+stage3-completion/docs/PENTEST_RUNBOOK.md	1230 bytes
+stage3-completion/docs/POINTS_MAPPING.md	3136 bytes
+stage3-completion/docs/QUICK_DEPLOY_SECURITY_OPERATIONS.md	4941 bytes
+stage3-completion/docs/REGULATORY_APPLICABILITY.md	2758 bytes
+stage3-completion/docs/RESOURCE_PROFILE.md	5687 bytes
+stage3-completion/docs/SECURITY_GATES.md	1296 bytes
+stage3-completion/docs/STAGE1_2_TOOL_RECONCILIATION.md	10097 bytes
+stage3-completion/docs/STAGE3_12_POINT_MAP.md	2115 bytes
+stage3-completion/docs/THREAT_INTELLIGENCE_AUTOMATION.md	6470 bytes
+stage3-completion/docs/THREAT_INTELLIGENCE.md	1656 bytes
+stage3-completion/docs/THREAT_INTEL.md	5571 bytes
+stage3-completion/docs/TOOLCHAIN.md	2055 bytes
+stage3-completion/docs/UNIFIED_SCOPE.md	3670 bytes
+stage3-completion/examples/findings.example.csv	530 bytes
+stage3-completion/examples/ingestion-events.example.csv	122 bytes
+stage3-completion/examples/security-events.jsonl	765 bytes
+stage3-completion/examples/threat-feed-updates.example.csv	139 bytes
+stage3-completion/frameworks/coverage.csv	7349 bytes
+stage3-completion/frameworks/coverage-status.csv	3680 bytes
+stage3-completion/frameworks/framework-coverage.csv	10631 bytes
+stage3-completion/frameworks/README.md	896 bytes
+stage3-completion/frameworks/RISK_MODEL.md	3130 bytes
+stage3-completion/.github/workflows/ci.yml	705 bytes
+stage3-completion/.gitignore	101 bytes
+stage3-completion/integrations/github-actions/audit-contracts-template.yml	1563 bytes
+stage3-completion/integrations/github-actions/audit-static-template.yml	1802 bytes
+stage3-completion/integrations/loki_event_bridge.py	4688 bytes
+stage3-completion/integrations/README.md	1609 bytes
+stage3-completion/integrations/systemd/slices-audit-metrics-exporter.service.example	1198 bytes
+stage3-completion/LICENSE	797 bytes
+stage3-completion/Makefile	604 bytes
+stage3-completion/monitoring/grafana/slices-audit-dashboard.json	3659 bytes
+stage3-completion/monitoring/grafana/slices-security-operations.json	14383 bytes
+stage3-completion/monitoring/loki/slices-security-rules.yaml	3112 bytes
+stage3-completion/monitoring/metric-map.csv	5266 bytes
+stage3-completion/monitoring/PLATFORM_MONITORING.md	5350 bytes
+stage3-completion/monitoring/prometheus/alerts.example.yml	2182 bytes
+stage3-completion/monitoring/prometheus/rules/slices-audit.rules.yml	6788 bytes
+stage3-completion/monitoring/prometheus/scrape-job.example.yml	308 bytes
+stage3-completion/pentest/scenarios.csv	3683 bytes
+stage3-completion/README.md	11302 bytes
+stage3-completion/requirements-dev.txt	15 bytes
+stage3-completion/run.sh	234 bytes
+stage3-completion/scripts/audit_metrics_exporter.py	15368 bytes
+stage3-completion/scripts/build_manifest.py	2378 bytes
+stage3-completion/scripts/coverage_summary.py	999 bytes
+stage3-completion/scripts/install_overlay.py	2642 bytes
+stage3-completion/scripts/normalize_scan_report.py	11625 bytes
+stage3-completion/scripts/record_feed_update.py	2119 bytes
+stage3-completion/scripts/record_ingestion_event.py	2381 bytes
+stage3-completion/scripts/register_pentest.py	1974 bytes
+stage3-completion/scripts/run_local_profile.py	14128 bytes
+stage3-completion/scripts/scope_guard.py	5774 bytes
+stage3-completion/scripts/tool_preflight.py	2657 bytes
+stage3-completion/scripts/update_attack_stix.py	1644 bytes
+stage3-completion/scripts/validate_configs.py	1666 bytes
+stage3-completion/scripts/validate_detection_pack.py	2650 bytes
+stage3-completion/scripts/validate_findings.py	2635 bytes
+stage3-completion/scripts/validate_yaml_configs.py	1161 bytes
+stage3-completion/scripts/verify_manifest.sh	153 bytes
+stage3-completion/secops.py	79385 bytes
+stage3-completion/SECURITY.md	516 bytes
+stage3-completion/SHA256SUMS	12832 bytes
+stage3-completion/ssas_live_dashboard.py	162400 bytes
+stage3-completion/ssas_v12.py	77965 bytes
+stage3-completion/tests/test_completion_kit.py	14803 bytes
+stage3-completion/tests/test_detection_pack.py	1756 bytes
+stage3-completion/tests/test_metrics_exporter.py	3722 bytes
+stage3-completion/tests/test_normalizer.py	2181 bytes
+stage3-completion/tests/test_security_coverage_metrics.py	1108 bytes
+stage3-completion/tests/test_system.py	13075 bytes
+stage3-completion/VERSION	6 bytes
+
+=== SEPARATE SOURCE DIRECTORIES ===
+1,3G	/home/user/SLICES-SECURITY-AUDIT-NEW/data
+8,6G	/home/user/SLICES-SECURITY-AUDIT-NEW/runs
+372K	/home/user/SLICES-SECURITY-AUDIT-NEW/evidence
+349M	/home/user/SLICES-SECURITY-AUDIT-NEW/repos
+96M	/home/user/SLICES-SECURITY-AUDIT-NEW/tools
+1,3M	/home/user/SLICES-SECURITY-AUDIT-NEW/.stage3-backups

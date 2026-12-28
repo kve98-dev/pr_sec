@@ -1,0 +1,27 @@
+SLICES / SSAS — ПРОГРАММНАЯ ПОСТАВКА
+
+Назначение:
+Отдельный комплект программных файлов SSAS. Это не полная копия
+SLICES-SECURITY-AUDIT-NEW.
+
+Исходный каталог: /home/user/SLICES-SECURITY-AUDIT-NEW
+Формирование UTC: 2026-12-28T11:30:12Z
+Формирование Europe/Amsterdam: 2026-12-28T12:30:12+01:00
+
+Включено при наличии:
+- stage3-completion/ — приложение, панели и вспомогательные компоненты;
+- detection/ — правила и конфигурации обнаружения;
+- config/, configs/, rules/, schemas/, templates/, static/, migrations/, systemd/;
+- модули secops.py, ssas_v12.py, ssas_live_dashboard.py (если в корне);
+- README, requirements, pyproject/setup и .env.example.
+
+Не включено:
+- data/ и базы SQLite/DB/WAL/SHM;
+- runs/, evidence/, reports/, scan-reports/, scan-results/;
+- repos/, tools/, .stage3-backups/;
+- логи, кэши, временные файлы, виртуальные окружения, node_modules и .git;
+- рабочие секреты и .env.
+
+Базы данных и материалы аудита хранятся отдельно от программной поставки.
+Данный экспорт не означает подтверждение готовности к промышленной эксплуатации.
+Перед установкой сверить импорты, конфигурацию, зависимости и целевую среду.
